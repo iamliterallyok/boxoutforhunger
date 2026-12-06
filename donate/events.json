@@ -6,6 +6,13 @@
   },
   "events": [
   {
+    "startDate": "2026-12-5",
+    "endDate": null,
+    "title": "Wake Competition Center",
+    "location": "111-121 Competition Center Dr, Morrisville, NC 27560",
+    "time": "All day"
+  },
+  {
     "startDate": "2026-11-11",
     "endDate": null,
     "title": "Pro 3:5",
