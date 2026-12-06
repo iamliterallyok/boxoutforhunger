@@ -23,8 +23,9 @@
   {
     "name": "Asher Perry",
     "role": "associate",
-    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "avatar": { "background": "#537e91", "skin": "#a96f50", "hair": "#24201e" }
+    "bio": "Our mission is to use the power of basketball to bring people together, give back to our community, and make a difference in the lives of those in need. Through basketball, food donations, and community outreach, we strive to spread kindness, provide support to less fortunate families, and remind everyone that a little generosity can go a long way. More than a game, it's about making a difference.",
+    "image": "../asherpfp.jpeg",
+    "imageAlt": "Asher Perry Profile Picture"
   },
   { "name": "Davis Jennings", "role": "Legal Representative" },
   { "name": "Rebecca Halberg", "role": "Secretary & Vice President" },
