@@ -1,34 +1,57 @@
 [
-  {
-    "name": "Carr Davis Jennings",
-    "role": "Founder",
-    "bio": "As the founder of Box Out for Hunger, I am passionate about using basketball to fight food insecurity and give back to my community. My goal is to bring people together to support families in need and make a lasting impact through service.",
-    "image": "../IMG_0609.jpg",
-    "imageAlt": "Carr at a Box Out For Hunger service event"
-  },
-  {
-    "name": "Jeremiah Adeyanju",
-    "role": "associate",
-    "bio": "I am passionate about Box Out for Hunger because I believe no one should have to worry about where their next meal will come from. I've always wanted to make a positive impact in my community, and I believe that even the smallest acts of kindness can make a big difference. Through donating to local food pantries, I hope to help families in need, inspire others to give back, and show that a little kindness can go a long way.",
-    "image": "../IMG_0806.jpg",
-    "imageAlt": "jeremiah adeyanju profile picture"
-  },
-  {
-    "name": "Charles Eyster",
-    "role": "associate",
-    "bio": "I am a high school student passionate about serving others, making a positive impact in my community, and using my skills to help those in need. Through Box Out for Hunger, I hope to make a lasting difference and inspire others to give back.",
-    "image": "../IMG_0610.jpg",
-    "imageAlt": "Charles at a Box Out For Hunger service event"
-  },
-  {
-    "name": "Asher Perry",
-    "role": "associate",
-    "bio": "Our mission is to use the power of basketball to bring people together, give back to our community, and make a difference in the lives of those in need. Through basketball, food donations, and community outreach, we strive to spread kindness, provide support to less fortunate families, and remind everyone that a little generosity can go a long way. More than a game, it's about making a difference.",
-    "image": "../asherpfp.jpeg",
-    "imageAlt": "Asher Perry Profile Picture"
-  },
-  { "name": "Davis Jennings", "role": "Legal Representative" },
-  { "name": "Rebecca Halberg", "role": "Secretary & Vice President" },
-  { "name": "Jon Corser", "role": "Treasurer" },
-  { "name": "Owen Keller", "role": "associate" }
+    {
+        "name":  "Carr Davis Jennings",
+        "role":  "Founder",
+        "bio":  "As the founder of Box Out for Hunger, I am passionate about using basketball to fight food insecurity and give back to my community. My goal is to bring people together to support families in need and make a lasting impact through service.",
+        "image":  "../IMG_0609.jpg",
+        "imageAlt":  "Carr at a Box Out For Hunger service event",
+        "footerOrder":  0,
+        "phone":  "+19193767768",
+        "phoneDisplay":  "919-376-7768",
+        "email":  "jenningscarr@gmail.com"
+    },
+    {
+        "name":  "Jeremiah Adeyanju",
+        "role":  "associate",
+        "bio":  "I am passionate about Box Out for Hunger because I believe no one should have to worry about where their next meal will come from. I\u0027ve always wanted to make a positive impact in my community, and I believe that even the smallest acts of kindness can make a big difference. Through donating to local food pantries, I hope to help families in need, inspire others to give back, and show that a little kindness can go a long way.",
+        "image":  "../IMG_0806.jpg",
+        "imageAlt":  "jeremiah adeyanju profile picture",
+        "footerOrder":  3
+    },
+    {
+        "name":  "Charles Eyster",
+        "role":  "associate",
+        "bio":  "I am a high school student passionate about serving others, making a positive impact in my community, and using my skills to help those in need. Through Box Out for Hunger, I hope to make a lasting difference and inspire others to give back.",
+        "image":  "../IMG_0610.jpg",
+        "imageAlt":  "Charles at a Box Out For Hunger service event",
+        "footerOrder":  4
+    },
+    {
+        "name":  "Asher Perry",
+        "role":  "associate",
+        "bio":  "Our mission is to use the power of basketball to bring people together, give back to our community, and make a difference in the lives of those in need. Through basketball, food donations, and community outreach, we strive to spread kindness, provide support to less fortunate families, and remind everyone that a little generosity can go a long way. More than a game, it\u0027s about making a difference.",
+        "image":  "../asherpfp.jpeg",
+        "imageAlt":  "Asher Perry Profile Picture",
+        "footerOrder":  5
+    },
+    {
+        "name":  "Davis Jennings",
+        "role":  "Legal Representative",
+        "footerOrder":  1
+    },
+    {
+        "name":  "Rebecca Halberg",
+        "role":  "Secretary \u0026 Vice President",
+        "footerOrder":  2
+    },
+    {
+        "name":  "Jon Corser",
+        "role":  "Treasurer",
+        "footerOrder":  6
+    },
+    {
+        "name":  "Owen Keller",
+        "role":  "Website Designer and Developer",
+        "footerOrder":  7
+    }
 ]

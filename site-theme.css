@@ -266,8 +266,8 @@ main h1#hero-title {
 }
 
 .donate-page .give-card {
-  border-top-color: #008cff;
-  background: #008cff;
+  border-top-color: #00d632;
+  background: #00d632;
   color: #fff;
 }
 
@@ -276,15 +276,15 @@ main h1#hero-title {
   color: #fff;
 }
 
-.donate-page .venmo-button {
+.donate-page .cashapp-button {
   background: #fff;
-  color: #008cff;
+  color: #080808;
 }
 
-.donate-page .venmo-button:hover,
-.donate-page .venmo-button:focus-visible {
-  background: #e8f5ff;
-  color: #0068c9;
+.donate-page .cashapp-button:hover,
+.donate-page .cashapp-button:focus-visible {
+  background: #f0f0f0;
+  color: #080808;
 }
 
 @media (max-width: 42.5rem), (max-aspect-ratio: 1.2294/1) {
